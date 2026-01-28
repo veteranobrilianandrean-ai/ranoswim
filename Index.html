@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RanoSwim | Kursus Renang Ceria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        .bg-pink-main { background-color: #FF69B4; }
+        .text-pink-main { color: #FF69B4; }
+        .border-pink-main { border-color: #FF69B4; }
+    </style>
+</head>
+<body class="bg-white text-gray-800 overflow-x-hidden">
+
+    <nav class="p-5 flex justify-between items-center shadow-sm sticky top-0 bg-white z-50">
+        <h1 class="text-2xl font-bold text-pink-main italic">RanoSwim.</h1>
+        <div class="space-x-6">
+            <a href="#" class="hover:text-pink-main">Home</a>
+            <a href="#program" class="hover:text-pink-main">Program</a>
+            <button class="bg-pink-main text-white px-5 py-2 rounded-full hover:scale-105 transition">Daftar</button>
+        </div>
+    </nav>
+
+    <section class="h-screen flex flex-col justify-center items-center text-center px-4">
+        <div data-aos="zoom-in" data-aos-duration="1000">
+            <h2 class="text-5xl md:text-7xl font-extrabold mb-4">Berenang Jadi <span class="text-pink-main">Seru!</span></h2>
+            <p class="text-lg mb-8 text-gray-600">Kursus renang profesional dengan teknik yang benar dan suasana menyenangkan.</p>
+            <a href="#program" class="bg-pink-main text-white px-10 py-4 rounded-full text-xl font-bold shadow-lg hover:bg-pink-600 transition-all animate-bounce">
+                Mulai Sekarang
+            </a>
+        </div>
+    </section>
+
+    <section id="program" class="py-20 bg-pink-50">
+        <div class="container mx-auto px-6">
+            <h3 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">Program Kami</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition" data-aos="fade-right" data-aos-delay="200">
+                    <div class="text-4xl mb-4">👶</div>
+                    <h4 class="text-xl font-bold mb-2">Anak-Anak</h4>
+                    <p class="text-gray-500">Membangun kepercayaan diri anak di dalam air sejak dini.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md border-2 border-pink-main" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-4xl mb-4">🏊</div>
+                    <h4 class="text-xl font-bold mb-2">Dewasa</h4>
+                    <p class="text-gray-500">Teknik dasar hingga gaya profesional untuk segala usia.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-md hover:shadow-xl transition" data-aos="fade-left" data-aos-delay="600">
+                    <div class="text-4xl mb-4">🏆</div>
+                    <h4 class="text-xl font-bold mb-2">Privat/Atlet</h4>
+                    <h4 class="text-gray-500 font-normal">Fokus pada performa dan kecepatan renang.</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center border-t">
+        <p>&copy; 2026 <span class="text-pink-main font-bold">RanoSwim</span>. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: false,
+        });
+    </script>
+</body>
+</html>
